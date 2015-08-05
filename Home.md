@@ -1,3 +1,5 @@
+![Logo](https://github.com/populov/google-sites-disqus/raw/master/gsd-logo.png)
+
 ## Integrate Disqus comments into your site, based on Google Sites
 
 There is a common question among Google Sites users: *how can I add Disqus comments to my site, based on Google Sites?*
