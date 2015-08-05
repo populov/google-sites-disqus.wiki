@@ -1,6 +1,6 @@
 ## Introduction
 
-There is a common question among Google Sites users: * _how can I add Disqus comments to my site, based on Google Sites?_ *
+There is a common question among Google Sites users: **_how can I add Disqus comments to my site, based on Google Sites?_**
 
 [Disqus](http://disqus.com) provides "Out of the box" solutions for some blog platforms and services, but not for Google Sites. 
 
@@ -38,4 +38,4 @@ Verified compatibility for these browsers (others should work too, but these one
   * Safari (iOS and Desktop).
 Works both over HTTP and HTTPS.
 
-[Читать эту инструкцию на русском (read this manual in Russian)](HowToUseRU)
+[Читать эту инструкцию на русском (read this manual in Russian)](How-To-Use-(Rus))
