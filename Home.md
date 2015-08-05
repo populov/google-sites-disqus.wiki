@@ -2,7 +2,7 @@
 
 There is a common question among Google Sites users: *how can I add Disqus comments to my site, based on Google Sites?*
 
-Here is the solution. See [How to use](HowToUse.md) page in Wiki.
+Here is the solution. See [How to use](How-To-Use) page in Wiki.
 
 See sample site (if it still works here, it will work for you): http://en.haunted-soft.com/apps/office-buzz
 
@@ -10,6 +10,6 @@ See sample site (if it still works here, it will work for you): http://en.haunte
 ## По-русски (In Russian):
 В интернете часто задают вопрос: *как добавить комментарии Disqus к моему сайту, сделанному в Google Sites?*
 
-А это готовое решение. Читай [как использовать](HowToUseRU.md) в Wiki.
+А это готовое решение. Читай [как использовать](How-To-Use-(Rus)) в Wiki.
 
 Пример (если работает здесь, то будет работать и у Вас): http://ru.haunted-soft.com/apps/office-buzz
